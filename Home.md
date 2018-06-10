@@ -1,5 +1,7 @@
 爬爬是一个帮助用户采集数据的 Chrome 插件，可在 Chrome 及 Chrome 内核的浏览器中使用，如 QQ 浏览器、360 浏览器、搜狗浏览器等。
 
+## 1.支持数据
+
 爬爬目前已支持以下数据源，若浏览器已安装插件，点击 Demo 链接可直接爬数。
 
 * 微信文章 - Demo: https://mp.weixin.qq.com/s?__biz=MzIxNDY3MTEzOQ==&mid=2247487231&idx=1&pass_ticket=zzzzzzzzzzzzz%3D...
