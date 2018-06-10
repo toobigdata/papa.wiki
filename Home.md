@@ -1,34 +1,34 @@
 爬爬是一个帮助用户采集数据的 Chrome 插件，可在 Chrome 及 Chrome 内核的浏览器中使用，如 QQ 浏览器、360 浏览器、搜狗浏览器等。
 
-爬爬目前支持的数据类型有：
+爬爬目前已支持以下数据源，若浏览器已安装插件，点击 Demo 链接可直接爬数。
 
-* 微信文章
-* 今日头条文章
-* 豆瓣电影
-* 大众点评
-* 链家租房
-* 我爱我家租房
-* 京东搜索
-* 京东商品
-* 京东商品评论
-* 淘宝商品
-* 淘宝众筹
-* 天猫商品
-* 天猫商品评论
-* 亚马逊用户
-* 亚马逊商品
-* 亚马逊商品评论
-* 亚马逊商家后台消息
-* Kickstarter 评论
-* Kickstarter 用户
-* 微博用户信息
-* 微博用户关系
-* 抖音视频
-* 抖音用户
-* 抖音用户喜欢的视频
-* 快手视频
-* 快手用户
-* 火山小视频
+* 微信文章 - Demo: https://mp.weixin.qq.com/s?__biz=MzIxNDY3MTEzOQ==&mid=2247487231&idx=1&pass_ticket=zzzzzzzzzzzzz%3D...
+* 今日头条文章 - Demo: https://www.toutiao.com/a6564937835667784199/
+* 豆瓣电影 - Demo: https://movie.douban.com/subject/1291546/
+* 大众点评 - Demo: http://www.dianping.com/shop/19428531
+* 链家租房 - Demo: https://bj.lianjia.com/zufang/101102869280.html
+* 我爱我家租房 - Demo: https://tj.5i5j.com/zufang/39136207.html
+* 京东搜索 - Demo: https://search.jd.com/Search?keyword=ticwatch&enc=utf-8&wq=ticwatch
+* 京东商品 - Demo: https://item.jd.com/7437800.html
+* 京东商品评论 - Demo: https://item.jd.com/7437800.html
+* 淘宝商品 - Demo: https://item.taobao.com/item.htm?id=567492490321
+* 淘宝众筹 - Demo: https://izhongchou.taobao.com/dreamdetail.htm?id=20076647
+* 天猫商品 - Demo: https://detail.tmall.com/item.htm?spm=a230r.1.14.1.4c30745aDl288D&id=570015250626&sku_properties=5919063:6536025
+* 天猫商品评论 - Demo: https://detail.tmall.com/item.htm?spm=a230r.1.14.1.4c30745aDl288D&id=570015250626&sku_properties=5919063:6536025
+* 亚马逊用户 - Demo: https://www.amazon.com/gp/profile/amzn1.account.AE5APW6S4F7VJV4UV2ZDINLOHJDQ/
+* 亚马逊商品 - Demo: https://www.amazon.com/toobigdata/dp/B07CN5WV3Y
+* 亚马逊商品评论 - Demo: https://www.amazon.com/product-reviews/B00YD547Q6/
+* 亚马逊商家后台消息 - Demo: https://sellercentral.amazon.com/messaging/inbox/ref=ag_cmin_wper_home?bt=&cs=1326999346&ct=&fi=ALL&nt=&pd=NEXT&pn=1
+* Kickstarter 评论 - Demo: https://www.kickstarter.com/projects/1739570430/you-suck-at-piano-2-you-still-suck/comments
+* Kickstarter 用户 - Demo: https://www.kickstarter.com/profile/1739570430/about
+* 微博用户信息 - Demo: https://weibo.com/p/1005051409424591/info
+* 微博用户关系 - Demo: https://weibo.com/p/1005051409424591/follow
+* 抖音视频 - Demo: https://www.douyin.com/share/video/6517911823285488904/
+* 抖音用户 - Demo: https://www.douyin.com/share/user/80812090202
+* 抖音用户喜欢的视频 - Demo: https://www.douyin.com/share/user/80812090202
+* 快手视频 - Demo: https://www.kuaishou.com/photo/380943713/5422080811
+* 快手用户 - Demo: https://live.kuaishou.com/profile/3xj2r3kwmzky3d9
+* 火山小视频 - Demo: http://reflow.huoshan.com/share/item/6564635585649052941/
 
 一、初次使用
 
